@@ -2,6 +2,8 @@
 
 Galaxian-style fixed shooter — modern edition.
 
+**[▶ Play online](https://barkinspider.github.io/galaxians/galaxians.html)**
+
 Part of the [Chateau Lake game collection](http://oracle.inetd.com/GAMES/) — coded by Qwen4 on a home PC using Basalt and Strata.
 
 ## Run
